@@ -1,0 +1,23 @@
+h1 {                       /* ID-CLASS-Element*/
+    color: #f00;         /* 0-0-1 */                            
+}
+
+.title1 {
+    color: #0f0;         /* 0-1-0*/
+}
+
+h1.title1 {
+    color: #ff0;         /* 0-1-1*/
+}
+
+#title1 {
+    color: #0ff;         /* 1-0-0*/
+}
+
+h1#title1 {
+    color: #f0f;         /* 1-0-1*/
+}
+
+h1.title1#title1 {
+    color: #00f;         /* 1-1-1*/
+}
